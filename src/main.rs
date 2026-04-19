@@ -1,13 +1,10 @@
-mod db;
-mod handlers;
-mod models;
-
 use axum::{
     routing::{get, post},
     Router,
 };
 use sqlx::PgPool;
 use std::sync::Arc;
+use url_shortener::handlers;
 
 #[tokio::main]
 async fn main() {
